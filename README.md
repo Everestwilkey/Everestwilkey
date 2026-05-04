@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Everest! 👋
 
-<!--
-**Everestwilkey/Everestwilkey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineer with a BS in Software Engineering from BYU-Idaho. I love building full-stack web applications and tools that help people learn and solve real problems.
 
-Here are some ideas to get you started:
+## 🔭 Currently Working On
+- **Personal CRM** — built with Next.js, Go, and PostgreSQL
+- **Mentor** — a VS Code extension that helps people learn to code through guided hints instead of just tabbing through autocomplete. Language-agnostic and powered by Claude or a local LLM
+- **RC Flight Logger** — tracking and analyzing RC flight data
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+Go, AI integrations with local LLMs, and optimizing token reduction to minimize API costs.
+
+## 💬 Ask Me About
+Full-stack development, web and app design, or any of the pinned projects on my GitHub.
+
+## 📫 How to Reach Me
+- **Email:** your@email.com
+- **LinkedIn:** linkedin.com/in/yourprofile
+
+⚡ **Fun fact:** If you want to go fly fishing, send me a message on LinkedIn — I'll take you out!
