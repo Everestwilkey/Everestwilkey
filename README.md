@@ -14,7 +14,7 @@ Go, AI integrations with local LLMs, and optimizing token reduction to minimize 
 Full-stack development, web and app design, or any of the pinned projects on my GitHub.
 
 ## 📫 How to Reach Me
-- **Email:** your@email.com
-- **LinkedIn:** linkedin.com/in/yourprofile
+- **Email:** themount707@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/everest-wilkey-540331222/
 
 ⚡ **Fun fact:** If you want to go fly fishing, send me a message on LinkedIn — I'll take you out!
